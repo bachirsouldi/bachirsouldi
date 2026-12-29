@@ -72,6 +72,17 @@ I build the software that runs a pharmaceutical factory, and the apps people dow
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+## 📊 GitHub activity
+
+<p align="center">
+  <a href="https://github.com/bachirsouldi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=bachirsouldi&theme=github-dark-blue&hide_border=true">
+      <img src="https://streak-stats.demolab.com/?user=bachirsouldi&theme=default&hide_border=true" alt="Bachir Souldi's GitHub contributions and streak">
+    </picture>
+  </a>
+</p>
+
 ## 📫 Let's build something
 
 Have a role or a project in mind? Write to me at **[contact@bachirsouldi.com](mailto:contact@bachirsouldi.com)**. I usually reply within a day.
